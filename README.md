@@ -99,10 +99,10 @@ Pré-requisitos: [Node.js](https://nodejs.org) 18 ou superior e Git.
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/SEU-USUARIO/sabor-de-mesa.git
+git clone https://github.com/davilobodantas/-Entreg-vel-8-de-Desenvolvimento-de-Interfaces-Din-micas-e-Reativas
 
 # 2. Entre na pasta
-cd sabor-de-mesa
+cd /-Entreg-vel-8-de-Desenvolvimento-de-Interfaces-Din-micas-e-Reativas
 
 # 3. Instale as dependências
 npm install
