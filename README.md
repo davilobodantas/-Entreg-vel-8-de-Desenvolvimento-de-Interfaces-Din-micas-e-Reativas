@@ -175,7 +175,7 @@ Porque é a porta de entrada do repositório e o recrutador tem pouco tempo: em 
 ## Autor
 
 **Davi Dantas**
-GitHub: [@SEU-USUARIO](https://github.com/SEU-USUARIO) | LinkedIn: [seu-perfil](https://linkedin.com/in/seu-perfil)
+GitHub: [@SEU-USUARIO](https://github.com/davilobodantas) | LinkedIn: https://www.linkedin.com/in/davi-lobo-dantas-94457a3b0/
 
 ## Créditos
 
