@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --color-ink: #1c2a22;
+  --color-leaf: #2f5d3a;
+  --color-leaf-dark: #214429;
+  --color-saffron: #f2b632;
+  --color-tomato: #d64545;
+  --color-mist: #f3f6f2;
+}
+
+body {
+  @apply bg-mist font-sans text-ink antialiased;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-saffron);
+  outline-offset: 2px;
+}
