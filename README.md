@@ -8,7 +8,7 @@ Projeto final da disciplina de React, concluindo o ciclo completo de desenvolvim
 
 | | Link |
 |---|---|
-| **Deploy (produção)** | https://SEU-PROJETO.vercel.app |
+| **Deploy (produção)** https://entreg-vel-8-de-desenvolvimento-de.vercel.app
 | **Repositório** https://github.com/davilobodantas/-Entreg-vel-8-de-Desenvolvimento-de-Interfaces-Din-micas-e-Reativas
 
 ## Prints de tela
